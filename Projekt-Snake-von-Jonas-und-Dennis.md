@@ -5,7 +5,23 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 ## FACHKOMPETENZ (40 Punkte)
 
 # Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
-<!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
+# - Algorithmenbeschreibung
+
+AL Beispiel findet man in unserem Code einen Algorithmus von Zeile 188 bis 198. Dieser Algorithmus sorgt dafür, dass Früchte random auf dem Spielfeld gespawnt werden. 
+
+# - Datentypen
+
+# - E/A-Operationen und Dateiverarbeitung
+
+# - Operatoren
+
+# - Kontrollstrukturen
+
+# - Funktionen
+
+# - Stringverarbeitung
+
+# - Strukturierte Datentypen
 
 # Sie können die Syntax und Semantik von Python (10)
 <!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
