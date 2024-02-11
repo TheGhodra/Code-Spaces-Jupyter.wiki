@@ -5,61 +5,26 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 ## FACHKOMPETENZ (40 Punkte)
 
 # Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
-# - Algorithmenbeschreibung und Datentypen
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/861ac845-ccab-417b-a0df-bdd69c68fefe)
 
-Als Beispiel findet man in unserem Code einen Algorithmus von Zeile 188 bis 198. Dieser Algorithmus sorgt dafür, dass Früchte random auf dem Spielfeld gespawnt werden. Außerdem findet man in den Zeilen 221 bis 232 einen weiteren Algorithmus, der die Hindernisse aus Level 2 zeichnet. 
+Wir haben für unser Snake Game viel mit Funktionen und Klassen gearbeitet, sodass alles strukturiert und geordnet dargestellt werden kann. Als Beispiel findet man in unserem Code einen Algorithmus, der dafür sorgt, dass Früchte random auf dem Spielfeld gespawnt werden. 
 
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/9460369e-730e-4c1f-a0e6-83395a25b32f)
 
-# - E/A-Operationen und Dateiverarbeitung
+Für die Darstellung des Körpers der Schlange haben wir beispielsweise Vektoren benutzt, um die jeweiligen Bilder der Körperteile an die richtige Stelle des Körpers zu positionieren. Je nachdem in welche Richtung sich die Schlange bewegt, wird die Grafik der Körperteile angepasst.
 
-Bei E/A Operationen haben wir unter anderem die Steuerung der Schlange mit Hilfe der Pfeiltasten oder WASD (siehe Zeilen 428 bis 448). In der Funktion "def Schlange_bewegen" (Zeile 63 bis 73) findet die Datenverarbeitung statt, da sich hier die Schlange durch die Werte für die Richtung bewegt welche durch die Pfeiltasten eingegeben werden. 
+Für die prozedurale Programmierung existieren außerdem einige Funktionen in unserem Code, die wiederum auf die main-Class zurückgreifen. Das hat den Vorteil, dass man nicht nochmal zusätzlich in die play-Loop Code reinschreiben muss und man dadurch Zeit und Speicherplatz spart.   
 
-Die Datei mit den gespeicherten Daten wird in "def laden()" (Zeilen 548 bis 568) in das Programm geladen In den Zeilen 1037 bis 1040 werden die Sternenlevel in die Datei gespeichert
-
-
-# - Operatoren
-
-In Zeile 280 sieht man eine Abfolge von "OR"-Operatoren. Die Zeile sorgt dafür, dass die Frucht nicht direkt neben einem Hindernis spawnt bzw. das jede Frucht erreichbar ist, z.B. wenn 2 Kakteen an einer Wandhälfte sind und die Frucht dazwischen liegt.
-
-In Zeile 286 stehen viele "<=", "<", "OR"- und "NOT"-Operatoren. Diese sorgen dafür, dass die Schlange nicht aus dem Feld rausfahren kann.
-
-
-# - Kontrollstrukturen
-
-In unserem Code haben wir viele If-Funktionen verwendet. Ein Beispiel findet man in Zeile 400, dass wenn man sich in Level 1 oder Level 2 befindet, die Schriftfarbe des Highscores dunkelgrün ist.
-
-In Zeile 401 befindet sich ein "else", dass die Schriftfarbe weiß färbt, wenn man sich in Level 3 befindet.
-
-Eine for-Schleife findet man z.B. in Zeile 214, die jedes Hindernis auf den Bildschirm malt
-
-Außerdem findet man im Code while-Schleifen, wie z.B. in den Zeilen 188 bis 198, die solange läuft bis für die Frucht eine Position gefunden wurde, die nicht in der Hindernisliste enthalten ist.
-
-
-# - Funktionen
-
-In Zeile 413 befindet sich beispielsweise die Funktion "def play()", welche dafür sorgt, dass das eigentliche Gameplay stattfinden kann. Die Funktion wird aufgerufen sobald man im Main Menü auf den Play-Button, oder nach dem Tod auf den Restart-Button drückt.
-
-
-# - Stringverarbeitung
-
-Die Funktion "def unlock_screen()" (ab Zeile 628) zeigt z.B. die Ausgabe von Text/Sätzen, welche mit Hilfe von String-Eingaben ermöglicht wird. Außerdem werden Strings in den Zeilen 123 bis 143 in der Funktion "def update_Kopf_Grafiken()" verwendet um festzustellen, welcher Skin gerade ausgewählt ist und dementsprechend den Kopf richtig darzustellen. 
-
-
-# - Strukturierte Datentypen
-
-In der "class Schlange" in den Zeilen 13 bis 175 wird die Schlange erstellt und ihre grundlegenden Funktionen erzeugt.
-
-In Zeile 15 befindet sich ein Beispiel für eine Liste, die die Startwerte bzw. den Körper der Schlange beinhaltet.
 
 # Sie können die Syntax und Semantik von Python (10)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/cec64aad-44aa-4dfb-bf2d-096515b05f02)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/2e115d8e-5e8d-47cc-b1d9-b7f0e4ab130a)
 
-Wir sind besonders auf unseren Levelscreen und auf die Freischaltung von Level 3 stolz, da man zunächst denkt, dass man durch die Erreichung von 3 Sternen bei den ersten 2 Leveln denkt, dass man das Spiel erfolgreich absolviert hat, aber dann doch noch eine Warnung kommt, dass man sich noch auf ein drittes Abenteuer gefasst machen kann, dass noch schwieriger ist, als die anderen davor. 
-Besonders der Aufbau des Codes ist in diesem Fall sehr strukturiert und gut lesbar. Natürlich spielt hier auch die Syntax eine wichtige Rolle, da der Code sonst nicht funktionieren würde oder es im Spiel selbst zu einigen Problemen kommen könnte.
-
-Den Code findet man in den Zeilen 891 bis 972.
+Diese Funktion wird in unserem dritten Level aufgerufen. Sie sorgt dafür, dass sich die Tastenkombination der Steuerung alle 10 Sekunden ändert. Damit das funktioniert, muss für die Steuerung wieder auf die main-Class zugegriffen werden, weil sich die Schlange sonst nicht bewegen könnte. Daraufhin folgen die if-Sätze, die festlegen in welche Richtung sich die Schlange bei der jeweiligen Taste bewegen soll. Wenn man sich in Level 1 und 2 befindet, passiert zunächst nichts und die Steuerung bleibt in ihrem ursprünglichen Zustand, aber wenn man in Level 3 ist, wird das Bild jede Sekunde 60 mal geupdatet und um einen Countdown von 10 Sekunden zu erhalten muss man diesen dann auf 600 festlegen. Nach Ablauf der 10 Sekunden wird dann die Tastenkombination umgekehrt und verhalten sich nun Spiegelverkehrt zum ursprünglichen Zustand.
 
 
 # Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
+ Hier eine Auflistung, wer was programmiert hat:
 
 Jonas:
 - class Frucht
@@ -88,13 +53,22 @@ Dennis:
 
 # Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
 
-Wir haben hauptsächlich auch als zusammengesetzte Datenstrukturen Listen mit Vektoren verwendet. Ein Beispiel hierfür findet man in "def random_hindernisse()" (Ab Zeile 221). In dieser Funktion werden die Hindernisse random auf dem Spielfeld gespawnt, falls diese in der Schlange oder Frucht liegen werden sie erneut randomized. Danach wird der finale Wert der Liste zugeordnet, welche später auf den Bildschirm gezeichnet wird.
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/b98b8a5d-682b-43df-b116-21ec60ef7eb0)
 
-Außerdem haben wir primitive Datenstrukturen in Form von Strings, Integers, booleans verwendet. Die Funktion "def unlock_screen()" (ab Zeile 628) zeigt z.B. die Ausgabe von Text/Sätzen.
+Wir haben hauptsächlich auch als zusammengesetzte Datenstrukturen Listen mit Vektoren verwendet. Ein Beispiel hierfür findet man in "def random_hindernisse()". In dieser Funktion werden die Hindernisse random auf dem Spielfeld gespawnt, falls diese in der Schlange oder Frucht liegen werden sie erneut randomized. Danach wird der finale Wert der Liste zugeordnet, welche später auf den Bildschirm gezeichnet wird.
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/9bddbeb3-417b-4217-b17a-282054aee40b)
+
+Außerdem haben wir primitive Datenstrukturen in Form von Strings, Integers, booleans verwendet. Die Funktion "def unlock_screen()" zeigt z.B. die Ausgabe von Text/Sätzen.
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/646033b7-b982-4ded-8e42-50a3aed21c08)
 
 Integers haben wir fast überall in unserem Code verwendet. Diese sorgen dafür, dass man Objekte auf die richtige Position platzieren kann.
 
-Booleans haben wir in ist_ton_an (z.B. in "def ton_aendern()" in Zeile 737) um festzustellen ob der Ton an- oder ausgeschaltet ist.
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/93c6cbad-f44b-4904-aeda-f24fe6c2e07f)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/96d5763c-dd50-477a-a1a7-2133150fb259)
+
+Booleans haben wir in ist_ton_an (z.B. in "def ton_aendern()") um festzustellen ob der Ton an- oder ausgeschaltet ist.
 
 
 ## METHODENKOMPETENZ (10 Punkte)
