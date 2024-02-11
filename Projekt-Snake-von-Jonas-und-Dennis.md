@@ -24,6 +24,7 @@ Diese Funktion wird in unserem dritten Level aufgerufen. Sie sorgt dafür, dass 
 
 
 # Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
+
  Hier eine Auflistung, wer was programmiert hat:
 
 Jonas:
@@ -75,56 +76,107 @@ Booleans haben wir in ist_ton_an (z.B. in "def ton_aendern()") um festzustellen 
 
 # Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
 
-![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/52385613-0583-49b9-a7d5-ebf18820a8d4)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/b735dbc1-34a5-4b0d-807d-36613ef151d3)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/ad3cb873-788a-403e-96f1-9fb72d426cd6)
+
+Für unser Projekt haben wir mit Visual Studio Code gearbeitet. Um gemeinsam am Projekt arbeiten zu können, haben wir zusätzlich noch eine "Live Share"-Extension runtergeladen, sodass wir in der gleichen Datei jeweils unseren Code verfassen konnten. Uns hat die Live Share Extension ziemlich gut gefallen, da man sich so nicht in die Quere kommen konnte und man evtl. den Code der anderen Person verbessern, oder sich gegenseitig helfen konnte, falls es zu Problemen kam.
 
 ![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/37d880d9-6a82-42d5-aa4c-f9d14f0d56f6)
 
-Wir haben hauptsächlich zusammen über Visual Studio Code mit Hilfe einer Live Share Extension gearbeitet, sodass jeder seinen zugewiesenen Part coden konnte. Wenn wir damit fertig waren haben wir immer unseren jeweiligen verfassten Code commited.
+Wenn wir mit unserem jeweiligen Code fertig waren, haben wir ihn in unser Repository committed.
 
 
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
 # Die Studierenden können ihre Software erläutern und begründen. (5)
-<!-- Jeder in der Gruppe: You have helped someone else and taught something to a fellow student (get a support message from one person) -->
+
+Das Projekt war im Großen und Ganzen eine wirklich tolle Erfahrung, da wir eine Menge neuer Dinge wie z.B. Teamarbeit, Zeitmanagement, aber auch neue Kenntnisse in Python und im Programmieren erlangen konnten.
+
+Gegenseitige Hilfe im Projekt war ein wichtiger Bestandteil, sodass man sein Wissen um einiges erweitern konnte.
+
+Jonas half Dennis bei folgenden Dingen:
+- Ich hatte anfangs Probleme, die Buttons in Pygame darzustellen bzw. erscheinen lassen zu können. Jonas hat mir dabei geholfen und gezeigt, wie man Buttons auch in der GUI darstellen lassen kann
+- Jonas hat mir dabei geholfen meine Kenntnisse über Pygame zu erweitern, da er zuvor in seiner Schulzeit schon viel mit Python zu tun hatte. Somit konnte ich neu erlerntes auch für unser Projekt erfolgreich umsetzen
+- Wenn ich mal an einem Punkt nicht weiterwusste hat mir Jonas immer geholfen und erklärt, wie ich was umsetzen kann
+
+Dennis half Jonas bei folgenden Dingen:
+- Ich wusste zu Beginn noch nicht wirklich wie ich ein Menü für unser Game kreieren konnte. Dennis hatte vor mir bereits unser Main Menü erstellt und hat mir mit diesem gezeigt, wie ich das Exit Menü designen und anpassen konnte. 
+- Dennis hat mir dabei geholfen, den Ton richtig abspielen zu lassen, da ich Ton an und aus anfangs verkehrt herum zugeordnet habe, und deswegen der Ton bei "Ton aus" immer an war und bei "Ton an" immer aus. 
+
+Generell konnten wir uns in dem Projekt viel gegenseitig unterstützen und ergänzen. Wenn jemand eine neue Idee oder Erweiterung für das Spiel vorgeschlagen hat, haben wir uns sofort hingesetzt und den Vorschlag in die Tat umgesetzt. Es hat sehr viel Spaß gemacht zu sehen, wie das Programm größer und größer wurde und wir sind sehr stolz auf das Ergebnis.
 
 # Sie können existierenden Code analysieren und beurteilen. (5)
-<!-- Pro Gruppe:You have critiqued another group project. Link to your critique here (another wiki page on your git) and link the project in the critique, use these evaluation criteria to critique the other project. Make sure they get a top grade after making the suggested changes -->
+
+Wir haben das Projekt "2048" von Leonie und Carolina bewertet. 
+Hier geht es zu unserer Grading Criteria für die beiden:
+https://github.com/TheGhodra/Projekt_Snake/wiki/Grading-Criteria-anderes-Projekt-(2048)
 
 # Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
-<!-- Which technology did you learn outside of the teacher given input -->
-<!-- Did you or your group get help from someone in the classroom (get a support message here from the person who helped you) -->
+ 
+- Zur Einarbeitung in Pygame hatten wir und zuvor ein paar Videos und Tutorials angeschaut, wie genau man bei der Entwicklung eines Spieles vorgehen muss und was man zu beachten hat. Die Seite [W3Schools](https://www.w3schools.com/python/), die wir unter anderem auch in der Vorlesung kennengelernt hatten, hat uns dabei geholfen unter anderem Klassen und Funktionen zu erstellen. Auch wie man Maus- und Tastatureingaben implementieren kann, haben wir uns durch das Anschauen von verschiedenen Videos auf [YouTube](https://www.youtube.com/watch?v=Hujzny-gkEk) beibringen können. 
 
+- Durch die Verwendung von Klassen, die für die Erstellung unserer Objekte dienen, konnten wir uns gut in das objektorientierte Programmieren einarbeiten und somit ein überschaubares Programm entwickeln.
+
+- Wir haben in unserem Projekt viele interaktive Elemente wie beispielsweise Buttons, Tastatur- und Mauseingaben für die Benutzeroberfläche implementiert. Um diese mit einzubinden mussten wir uns erst einmal informieren, wie man solche interaktiven Technologien in Python mit einbinden kann.
 
 
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
 # Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
 
-Zu Beginn hatten wir starke Probleme bei der Erstellung von Level 2, da hier Kakteen als Hindernisse hinzukamen und man stirbt, wenn man diese berührt. Das Schwierige daran war, dass die Kakteen immer wieder an der gleichen Position wie die Frucht gespawnt sind. Wir waren an dieser Stelle sehr verzweifelt, weil wir ja eigentlich definiert haben, dass die Kakteen nicht an der selben Stelle wie die Frucht platziert werden darf. Unsere Lösung war dann, dass wir eine Fruchtliste erstellt haben, dann haben wir beim Start 2 Früchte generieren lassen, diese der Liste angehängt und immer beim Spawn einer Frucht die Frucht mit dem Index -2 spawnen lassen. Während die für den Index -1 immer gilt, dass diese nicht in den Kakteen spawnen kann.
+Welche Probleme gab es?
+Zu Beginn hatten wir starke Probleme bei der Erstellung von Level 2, da hier Kakteen als Hindernisse hinzukamen und man stirbt, wenn man diese berührt. Das Schwierige daran war, dass die Kakteen immer wieder an der gleichen Position wie die Frucht gespawnt sind. Wir waren an dieser Stelle für einige Zeit ziemlich verzweifelt, weil wir ja eigentlich bereits definiert haben, dass die Kakteen nicht an der selben Stelle wie die Frucht platziert werden darf. Trotzdem haben wir uns dann nicht davon unterkriegen lassen und haben noch eine Lösung für das Problem gefunden. Unsere Lösung war dann, dass wir eine Fruchtliste erstellt haben, dann haben wir beim Start 2 Früchte generieren lassen, diese der Liste angehängt und immer beim Spawn einer Frucht die Frucht mit dem Index -2 spawnen lassen. Während die für den Index -1 immer gilt, dass diese nicht in den Kakteen spawnen kann.
 
 Der oben beschriebene Code befindet sich in den Zeilen 178 (class frucht) bis 232 (class hindernisse) und in Zeile 280.
 
 Bei der Implementation hatten wir ab und zu Klammern vergessen oder "=" statt "==". Bei Einfügen von Dateien wurde auch manchmal das falsche Format geschrieben. Funktionen wurden manchmal nicht aufgerufen und man wunderte sich warum das Programm nicht funktionierte :-)
 
-Vom Zeit- bzw. Teammanagement hat alles gut funktioniert, jeder wusste was er zu tun hatte und es gab nie irgendwelche Streitigkeiten. Somit kamen wir recht zügig voran und konnten das Projekt fristgerecht beenden.
+Wie hat das Zeitmanagement geklappt?
+Vom Zeitmanagement hat alles gut funktioniert. Meistens haben wir uns nach den Vorlesungen auf den Weg nach Hause gemacht und uns direkt online im Discord wieder getroffen, um unser Projekt zu erweitern. Wir haben, bevor wir mit dem Coden angefangen haben, ausgemacht wer was machen will und es dann umgesetzt. Somit  wusste jeder was er zu tun hatte und es gab diesbezüglich nie irgendwelche Probleme oder Streitigkeiten. Durch die genaue Planung kamen wir recht zügig voran und konnten unser Projekt fristgerecht abschließen.
 
-Bei den Funktionalitäten klappt auch alles gut bzw. alles funktioniert so, wie es funktionieren sollte.
+Auf was sind wir stolz?
+Besonders stolz sind wir auf den Aufbau und die Funktion unseres Spiels. Man kann zwischen 2 verschiedenen Skins wählen und für die verschiedenen Level muss man jeweils 3 Sterne erreichen um das dritte Level freizuschalten. Das gibt dem Spiel letztendlich ein "Ziel", welches vom Spieler erreicht werden soll.  
 
 
 ## Kenntnisse in prozeduraler Programmierung:
 
 # - Algorithmenbeschreibung
 
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/0b2fc252-1835-49b8-85eb-7cac600e9550)
+
+
 # - Datentypen
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/0fa98a1a-0238-4b9a-839f-b0924ee8fe47)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/56af46cc-4cbb-44cf-a824-6e96d64441cf)
+
 
 # - E/A-Operationen und Dateiverarbeitung
 
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/5a200196-d2e9-4ce7-8b25-6b9a7d8d9b19)
+
+
 # - Operatoren
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/797716ef-0cba-4f87-8169-b8869372c1c1)
+
 
 # - Kontrollstrukturen
 
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/31dd0bef-d6d4-49b0-b7c6-3646f1e0e95d)
+
+
 # - Funktionen
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/80a0ea46-03fd-4fe6-98d5-b59b6eafc254)
+
 
 # - Stringverarbeitung
 
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/3964ca2d-11be-434e-8912-5009b208fab6)
+
+
 # - Strukturierte Datentypen
+
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/567bebf4-faaf-491c-b100-07bf521126d6)
+![image](https://github.com/TheGhodra/Code-Spaces-Jupyter/assets/152898751/1ad10069-3420-4dd7-b799-fda72d9b9a20)
