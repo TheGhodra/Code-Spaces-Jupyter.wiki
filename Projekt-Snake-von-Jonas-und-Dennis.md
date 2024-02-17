@@ -108,7 +108,7 @@ Generell konnten wir uns in dem Projekt viel gegenseitig unterstützen und ergä
 # Sie können existierenden Code analysieren und beurteilen. (5)
 
 Wir haben das Projekt "2048" von Leonie und Carolina bewertet. 
-Hier geht es zu unserer Grading Criteria für die beiden:
+Hier geht es zu unserer Grading Criteria für die Beiden:
 https://github.com/TheGhodra/Projekt_Snake/wiki/Grading-Criteria-anderes-Projekt-(2048)
 
 # Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
@@ -129,10 +129,10 @@ Zu Beginn hatten wir starke Probleme bei der Erstellung von Level 2, da hier Kak
 
 Der oben beschriebene Code befindet sich in den Zeilen 178 (class frucht) bis 232 (class hindernisse) und in Zeile 280.
 
-Bei der Implementation hatten wir ab und zu Klammern vergessen oder "=" statt "==". Bei Einfügen von Dateien wurde auch manchmal das falsche Format geschrieben. Funktionen wurden manchmal nicht aufgerufen und man wunderte sich warum das Programm nicht funktionierte :-)
+Bei der Implementation hatten wir ab und zu Klammern vergessen oder "=" statt "==". Beim Einfügen von Dateien wurde auch manchmal das falsche Format geschrieben. Funktionen wurden manchmal nicht aufgerufen und man wunderte sich warum das Programm nicht funktionierte :-)
 
 Wie hat das Zeitmanagement geklappt?
-Vom Zeitmanagement hat alles gut funktioniert. Meistens haben wir uns nach den Vorlesungen auf den Weg nach Hause gemacht und uns direkt online im Discord wieder getroffen, um unser Projekt zu erweitern. Wir haben, bevor wir mit dem Coden angefangen haben, ausgemacht wer was machen will und es dann umgesetzt. Somit  wusste jeder was er zu tun hatte und es gab diesbezüglich nie irgendwelche Probleme oder Streitigkeiten. Durch die genaue Planung kamen wir recht zügig voran und konnten unser Projekt fristgerecht abschließen.
+Vom Zeitmanagement hat alles gut funktioniert. Meistens haben wir uns nach den Vorlesungen auf den Weg nach Hause gemacht und uns direkt online im Discord wieder getroffen, um unser Projekt zu erweitern. Wir haben, bevor wir mit dem Coden angefangen haben, ausgemacht wer was machen will und es dann genau so umgesetzt. Somit  wusste jeder was er zu tun hatte und es gab diesbezüglich nie irgendwelche Probleme oder Streitigkeiten. Durch die genaue Planung kamen wir recht zügig voran und konnten unser Projekt fristgerecht abschließen.
 
 Auf was sind wir stolz?
 Besonders stolz sind wir auf den Aufbau und die Funktion unseres Spiels. Man kann zwischen 2 verschiedenen Skins wählen und für die verschiedenen Level muss man jeweils 3 Sterne erreichen um das dritte Level freizuschalten. Das gibt dem Spiel letztendlich ein "Ziel", welches vom Spieler erreicht werden soll.  
